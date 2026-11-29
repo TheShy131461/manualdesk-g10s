@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+work/
+data/
+models/
+bin/
+tests/capability/results/
+.env
+.env.*
+~$*

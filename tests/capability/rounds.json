@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "初版",
+    "scores": {
+      "minimind-book": 0,
+      "minimind-agent": 81.25,
+      "deepseek-book": 27.33,
+      "deepseek-agent": 75.0
+    }
+  },
+  {
+    "stage": "开卷对照",
+    "scores": {
+      "minimind-book": 0,
+      "minimind-agent": 79.17,
+      "deepseek-book": 92.85,
+      "deepseek-agent": 91.67
+    }
+  },
+  {
+    "stage": "改进选择与追问",
+    "scores": {
+      "minimind-agent": 100.0,
+      "deepseek-agent": 100.0,
+      "minimind-book": 0,
+      "deepseek-book": 92.85
+    }
+  },
+  {
+    "stage": "扩题复测",
+    "scores": {
+      "minimind-book": 0,
+      "minimind-agent": 74.97,
+      "deepseek-book": 94.22,
+      "deepseek-agent": 75.72
+    }
+  },
+  {
+    "stage": "合并验收",
+    "scores": {
+      "minimind-book": 0,
+      "minimind-agent": 86.1,
+      "deepseek-book": 94.07,
+      "deepseek-agent": 97.69
+    }
+  }
+]

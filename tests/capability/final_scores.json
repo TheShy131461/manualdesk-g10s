@@ -1,0 +1,46 @@
+{
+  "minimind-book": {
+    "score": 0,
+    "perfect": 0,
+    "scenarios": 54,
+    "errors": 0,
+    "calls": 1,
+    "tokens": 18622,
+    "first": 0,
+    "second": 0
+  },
+  "minimind-agent": {
+    "score": 86.1,
+    "perfect": 44,
+    "scenarios": 54,
+    "errors": 0,
+    "calls": 28,
+    "tokens": 0,
+    "reused_requests": 0,
+    "mode_repairs": 0,
+    "first": 100.0,
+    "second": 74.97
+  },
+  "deepseek-book": {
+    "score": 94.07,
+    "perfect": 41,
+    "scenarios": 54,
+    "errors": 0,
+    "calls": 1,
+    "tokens": 20620,
+    "first": 90.07,
+    "second": 97.28
+  },
+  "deepseek-agent": {
+    "score": 97.69,
+    "perfect": 51,
+    "scenarios": 54,
+    "errors": 0,
+    "calls": 69,
+    "tokens": 647385,
+    "reused_requests": 64,
+    "mode_repairs": 2,
+    "first": 94.79,
+    "second": 100.0
+  }
+}
